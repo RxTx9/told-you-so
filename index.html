@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:">
+    <title>Status</title>
+    <link rel="stylesheet" href="./v/c5616ade1733/style.css">
+    <script type="module" src="./v/c5616ade1733/app.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section id="unlock-panel" class="unlock-panel" aria-labelledby="unlock-heading">
+        <h1 id="unlock-heading">Status</h1>
+        <form id="unlock-form">
+          <label class="field-label" for="passphrase">Wachtwoordzin</label>
+          <input id="passphrase" type="password" autocomplete="current-password" required>
+          <label class="remember-label" for="remember-key">
+            <input id="remember-key" type="checkbox">
+            <span>Onthoud op dit apparaat</span>
+          </label>
+          <button type="submit">Ontgrendelen</button>
+        </form>
+        <p id="unlock-message" class="status-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="dashboard" hidden>
+        <header class="page-header">
+          <h1>Status</h1>
+          <p class="updated-label">Bijgewerkt <time id="updated-date"></time></p>
+        </header>
+
+        <div id="stale-banner" class="stale-banner" role="status" hidden>
+          Deze gegevens zijn meer dan 36 uur geleden gecontroleerd.
+        </div>
+
+        <div id="view-root"></div>
+
+        <footer class="page-footer">
+          <p id="data-footer"></p>
+          <div class="device-actions">
+            <button id="forget-key" class="text-button" type="button">Vergeet op dit apparaat</button>
+            <p id="device-message" class="status-message" role="status" aria-live="polite"></p>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
